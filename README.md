@@ -129,6 +129,6 @@ pnpm --filter @delta-curator/worker build
 
 ## License scope
 
-Earlier grants remain valid. The existing Microsoft OAuth integration in apps/worker/src/auth/index.ts is adapted from harmonia. Preserve all earlier permissions and notices for that material, including any applicable MIT grants. Only eligible new expression is subject to Policy B.
+Earlier grants remain valid. The existing Microsoft OAuth integration in apps/worker/src/auth/index.ts is adapted from harmonia. Preserve all earlier permissions and notices for that material, including any applicable MIT grants.
 
-Policy B applies to qualifying new contributions only. It excludes Anthropic and prohibits direct or indirect submission of covered material to Anthropic services, including Claude and Claude Code. See [LICENSE](LICENSE) for terms and exceptions.
+MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
