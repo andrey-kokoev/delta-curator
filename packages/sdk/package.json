@@ -1,4 +1,5 @@
 {
+  "license": "SEE LICENSE IN LICENSE",
   "name": "@delta-curator/sdk",
   "version": "0.1.0",
   "description": "Plugin helpers and utilities",

@@ -126,3 +126,9 @@ pnpm --filter @delta-curator/worker build
 - Active project still exists as a config convenience (`/config/active`), but operation endpoints are explicitly project-scoped.
 - Worker includes schema-adaptive persistence paths for compatibility with legacy/new D1 table shapes.
 - If route contracts or source state semantics change, update both `README.md` and `AGENTS.md`.
+
+## License scope
+
+Earlier grants remain valid. The existing Microsoft OAuth integration in apps/worker/src/auth/index.ts is adapted from harmonia. Preserve all earlier permissions and notices for that material, including any applicable MIT grants. Only eligible new expression is subject to Policy B.
+
+Policy B applies to qualifying new contributions only. It excludes Anthropic and prohibits direct or indirect submission of covered material to Anthropic services, including Claude and Claude Code. See [LICENSE](LICENSE) for terms and exceptions.
