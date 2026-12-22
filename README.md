@@ -131,4 +131,4 @@ pnpm --filter @delta-curator/worker build
 
 Earlier grants remain valid. The existing Microsoft OAuth integration in apps/worker/src/auth/index.ts is adapted from harmonia. Preserve all earlier permissions and notices for that material, including any applicable MIT grants.
 
-MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
+MITNC-1.0 applies to eligible material. See LICENSE and NOTICE in the repository root.
